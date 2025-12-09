@@ -1,5 +1,6 @@
 {
-  "private": true,
+  "name": "turbo",
+  "version": "1.100.21",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -14,5 +15,8 @@
     "@types/node": "^22",
     "@types/react": "^19",
     "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
